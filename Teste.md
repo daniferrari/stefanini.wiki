@@ -1,4 +1,6 @@
-## Para fazer o teste é necessário, no root do projeto, é necessário instalar:
+## Ferramentas necessárias para o teste
+
+### Para fazer o teste é necessário instalar:
 * npm install -g protractor
 
 Faça o update do webdriver-manager, e deixe o rodando em uma aba.
