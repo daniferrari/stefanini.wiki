@@ -6,8 +6,8 @@ Para rodar o projeto é necessário:
 * Node.js
 
 **na pasta raiz:**
-npm install
-npm start
+* npm install
+* npm start
 
 # Documentação 
 ## Ferramentas
